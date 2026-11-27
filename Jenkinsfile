@@ -13,7 +13,7 @@ pipeline{
    }
      stage('Deploy'){
      steps{
-      echo 'Deploy__project'
+      echo 'Deploy__project__Successfully'
      }
    }
  }
